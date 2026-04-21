@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 1st Birthday Caleb</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ffe6f0, #e6f7ff);
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        /* Fade-in effect */
+        .fade {
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Hearts */
+        .heart {
+            position: absolute;
+            color: pink;
+            font-size: 18px;
+            animation: floatUp 6s infinite;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh);
+                opacity: 0;
+            }
+
+            50% {
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(-10vh);
+                opacity: 0;
+            }
+        }
+
+        /* Header */
+        h1 {
+            font-size: 30px;
+            margin-top: 20px;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            color: #555;
+        }
+
+        /* Card layout */
+        .section {
+            width: 92%;
+            max-width: 900px;
+            margin: 20px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 18px;
+            border-radius: 16px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Gallery */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .gallery img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 12px;
+        }
+
+        /* Button */
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 25px;
+            background: #ff7aa2;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        /* Cake animation */
+        .cake {
+            font-size: 60px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        /* Footer */
+        footer {
+            margin: 30px;
+            font-size: 13px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body class="fade">
+
+    <!-- Floating hearts -->
+    <div class="heart" style="left:10%;">💖</div>
+    <div class="heart" style="left:30%;">💙</div>
+    <div class="heart" style="left:60%;">💖</div>
+    <div class="heart" style="left:80%;">💙</div>
+
+    <h1>🎉 Happy 1st Birthday Caleb 🎉</h1>
+    <p class="subtitle">Our little prince turns ONE today 👶💙</p>
+
+    <div class="cake">🎂</div>
+
+    <!-- Music -->
+    <audio id="song" src="Caleb.mp4"></audio>
+    <button onclick="document.getElementById('song').play()">
+        ▶ Play Caleb’s Song
+    </button>
+
+    <!-- Gallery -->
+    <div class="section card fade">
+        <h2>📸 Memories of Our Baby Boy</h2>
+        <div class="gallery">
+            <img src="a.jpeg">
+            <img src="b.PNG">
+        </div>
+    </div>
+
+    <!-- Message -->
+    <div class="section card fade">
+        <h2>💙 Message from Mom & Dad</h2>
+        <p>
+            Dear son, you are our greatest blessing.
+            You brought love, peace, and happiness into our lives.
+            We are so proud to be your parents and will always protect and love you endlessly.
+        </p>
+    </div>
+
+    <!-- Wishes -->
+    <div class="section card fade">
+        <h2>🌟 Wishes for Your Future</h2>
+        <p>
+            May your life always be filled with happiness, protection, and endless blessings.
+            May you grow strong, kind, and successful in everything you do.
+        </p>
+    </div>
+
+    <footer>
+        Made with endless love for Caleb 💙<br>
+        © All rights reserved — printedlove_mag
+    </footer>
+
+    <script>
+        document.body.addEventListener("click", function () {
+            document.getElementById("song").play();
+        }, { once: true });
+    </script>
+
+</body>
+
+</html>
